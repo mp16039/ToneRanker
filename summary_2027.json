@@ -1,0 +1,24 @@
+{
+ "settings": {
+  "half_life_years": 1.5,
+  "prior_sd": 1.5,
+  "season_sd": 0.8,
+  "sims": 40000
+ },
+ "grade3": {
+  "p_feeder_wins": 0.293575,
+  "p_australian_band_wins": 0.178225,
+  "p_nz_standalone_band_wins": 0.5282,
+  "expected_feeder_bands_in_top3": 0.829275,
+  "p_both_feeders_top3": 0.118725,
+  "p_no_feeder_in_top3": 0.28945
+ },
+ "grade_means": {
+  "G1": 3.507,
+  "G2": 1.637,
+  "G3": -0.185,
+  "4A": -1.255,
+  "4B": -3.721,
+  "JUV": -0.0
+ }
+}
